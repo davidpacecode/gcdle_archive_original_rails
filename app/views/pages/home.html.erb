@@ -3,5 +3,10 @@
   <div><h1 class="text-3xl font-bold">GCD'le</h1></div>
   <div>Just like that other word game...but for GCD!</div>
   <div><button class="btn btn-primary">Play</button></div>
+  <div class="text-center">
+    <b><%= @current_game_date.to_fs(:long_ordinal) %></b>
+    <%= tag.br %>
+    Game Number <%= @current_game_number %>
+  </div>
 </div>
 
