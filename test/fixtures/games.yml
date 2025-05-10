@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  word_id: one
+  guess_1: MyString
+  guess_2: MyString
+  guess_3: MyString
+  guess_4: MyString
+  guess_5: MyString
+  guess_6: MyString
+  status: MyString
+  attempts: 1
+
+two:
+  word_id: two
+  guess_1: MyString
+  guess_2: MyString
+  guess_3: MyString
+  guess_4: MyString
+  guess_5: MyString
+  guess_6: MyString
+  status: MyString
+  attempts: 1

@@ -1,0 +1,62 @@
+<%= form_with(model: game, class: "contents") do |form| %>
+  <% if game.errors.any? %>
+    <div id="error_explanation" class="bg-red-50 text-red-500 px-3 py-2 font-medium rounded-md mt-3">
+      <h2><%= pluralize(game.errors.count, "error") %> prohibited this game from being saved:</h2>
+
+      <ul class="list-disc ml-6">
+        <% game.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="my-5">
+    <%= form.label :word_id_id %>
+    <%= form.text_field :word_id_id, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:word_id_id].none?, "border-red-400 focus:outline-red-600": game.errors[:word_id_id].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_1 %>
+    <%= form.text_field :guess_1, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_1].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_1].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_2 %>
+    <%= form.text_field :guess_2, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_2].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_2].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_3 %>
+    <%= form.text_field :guess_3, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_3].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_3].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_4 %>
+    <%= form.text_field :guess_4, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_4].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_4].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_5 %>
+    <%= form.text_field :guess_5, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_5].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_5].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :guess_6 %>
+    <%= form.text_field :guess_6, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:guess_6].none?, "border-red-400 focus:outline-red-600": game.errors[:guess_6].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :status %>
+    <%= form.text_field :status, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:status].none?, "border-red-400 focus:outline-red-600": game.errors[:status].any?}] %>
+  </div>
+
+  <div class="my-5">
+    <%= form.label :attempts %>
+    <%= form.number_field :attempts, class: ["block shadow-sm rounded-md border px-3 py-2 mt-2 w-full", {"border-gray-400 focus:outline-blue-600": game.errors[:attempts].none?, "border-red-400 focus:outline-red-600": game.errors[:attempts].any?}] %>
+  </div>
+
+  <div class="inline">
+    <%= form.submit class: "w-full sm:w-auto rounded-md px-3.5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white inline-block font-medium cursor-pointer" %>
+  </div>
+<% end %>
